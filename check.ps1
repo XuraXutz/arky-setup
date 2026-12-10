@@ -3,6 +3,8 @@ Write-Host "--- versoes ---"
 python --version
 pip --version
 git --version
+gh --version
+$PSVersionTable.PSVersion.ToString() | Out-Host
 git config --global user.name
 git config --global user.email
 Write-Host "--- github cli ---"
